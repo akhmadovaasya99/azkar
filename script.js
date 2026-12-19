@@ -10,7 +10,7 @@ function render(card) {
   const target = Number(card.dataset.target);
   const button = card.querySelector('.count');
   card.querySelector('progress').value = count;
-  button.textContent = count === target ? `Готово ✓ ${count}/${target}` : `Прочитано ${count}/${target} · +1`;
+  button.textContent = count === target ? `Готово ✓ ${count}/${target}` : `Прочитано ${count}/${target}`;
   button.disabled = count >= target;
   updateTotal();
 }
